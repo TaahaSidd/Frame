@@ -1,0 +1,31 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Video storage
+storage/*
+!storage/.gitkeep
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Java
+target/
+.gradle/
+*.class
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
