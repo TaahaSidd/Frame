@@ -171,7 +171,6 @@ Open `http://localhost:5173` in your browser.
 | **Canvas Base** | `#020402` | Primary dark studio background |
 | **Soft Linen** | `#F1F2EB` | Primary foreground text & borders |
 | **Pure Red** | `#EF2917` | Primary brand actions (`Approve`, `Render`, live status) |
-| **Navy Electric** | `#390099` | AI processing badges & secondary accents |
 
 ---
 
